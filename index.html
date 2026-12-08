@@ -20,6 +20,7 @@
       <a href="#reel">Showreel</a>
       <a href="#work">Selected work</a>
       <a href="#training">Training</a>
+      <a href="#diary">Acting diary</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -108,8 +109,38 @@
       <p class="small-note">Add your CV PDF to the assets folder using this filename, or change the link in index.html.</p>
     </section>
 
+    <section class="diary section-pad" id="diary">
+      <div class="section-label"><span>05</span> ACTING DIARY</div>
+      <div class="section-heading diary-heading">
+        <p class="eyebrow">THE WORK BETWEEN THE SCENES</p>
+        <h2>A practice of <em>discovery.</em></h2>
+        <p class="diary-intro">A personal record of classes, exercises, observations and the discoveries that shape my work as an actor.</p>
+      </div>
+      <div class="diary-layout">
+        <div class="calendar-panel">
+          <div class="calendar-topline">
+            <p class="eyebrow">LESSON JOURNAL</p>
+            <div class="calendar-controls">
+              <button class="calendar-arrow" id="prev-month" type="button" aria-label="Previous month">←</button>
+              <button class="calendar-arrow" id="next-month" type="button" aria-label="Next month">→</button>
+            </div>
+          </div>
+          <div class="calendar-month-row"><h3 id="calendar-month">December 2026</h3><span id="calendar-count">0 ENTRIES</span></div>
+          <div class="calendar-grid" id="calendar-grid" aria-label="Acting diary calendar"></div>
+          <div class="calendar-legend"><span class="legend-dot"></span> LESSON / DIARY ENTRY</div>
+        </div>
+        <article class="diary-entry" aria-live="polite">
+          <p class="eyebrow" id="entry-date">YOUR JOURNAL</p>
+          <h3 id="entry-title">The process, day by day.</h3>
+          <p id="entry-body">Choose a highlighted date to revisit a lesson or reflection. Your diary will grow as you add entries from your acting training.</p>
+          <div class="entry-tags" id="entry-tags"><span>ACTING</span><span>REFLECTION</span></div>
+        </article>
+      </div>
+      <p class="small-note diary-note">The calendar starts empty. Add your real lesson notes to the diary data in script.js; no lessons or experiences have been invented.</p>
+    </section>
+
     <section class="contact section-pad" id="contact">
-      <div class="section-label"><span>05</span> CONTACT</div>
+      <div class="section-label"><span>06</span> CONTACT</div>
       <p class="eyebrow">LET’S CONNECT</p>
       <h2>Every story<br>starts with a <em>hello.</em></h2>
       <a class="contact-email" href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com ↗</a>
