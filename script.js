@@ -234,8 +234,20 @@ const diaryEntries = {
   },
 
   "2026-11-23": {
-    title: "New Scenario for Scene",
-    body: `Practising in the meeting room in the office.`,
+    title: "Hopelessly Devoted: Scene Practice",
+    body: `We worked on our dialogue, Hopelessly Devoted, in the meeting room at the office.
+
+Working in a Different Environment
+
+One thing I particularly enjoyed was rehearsing in a different environment. The meeting room was quite small and enclosed, which created an interesting atmosphere. It almost felt like being inside a prison cell.
+
+I noticed how much the physical environment influenced the way I experienced the scene. Because the room was so confined, I found it easier to imagine myself in a real situation rather than simply rehearsing in a classroom.
+
+It made me realise how important the surroundings can be in creating a believable performance. Sometimes, a change of space can help you connect with a scene in a completely different way.
+
+Personal Reflection
+
+I enjoyed this experience because it allowed me to respond more naturally to the environment around me. I would like to continue exploring how different spaces, atmospheres and physical surroundings can influence my character and the choices I make as an actor.`,
     tags: ["SCENE STUDY", "REHEARSAL"]
   },
 
