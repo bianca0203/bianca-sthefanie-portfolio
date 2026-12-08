@@ -17,9 +17,39 @@ document.getElementById('year').textContent = new Date().getFullYear();
 // ACTING DIARY: add your real lesson records in the diaryEntries object below.
 // Date format: YYYY-MM-DD. Example structure (keep commented until you have a real entry):
 // "2026-12-08": { title: "Working with intention", body: "Your reflection...", tags: ["ACTING", "SCENE STUDY"] }
+
 const diaryEntries = {
-  // Add real lesson entries here.
+  "2026-12-08": {
+    title: "Movement, Urgency and Intimacy",
+    body: `FIRST CLASS — STEVE'S DREAM SCENE
+
+We rehearsed Steve's dream scene, in which I played the mother. We worked on the physical movements within the scene. I also observed Sarah directing, paying attention to how she used movement to shape the performance.
+
+After watching the scene, Blanca gave me feedback. She suggested that I could communicate a stronger sense of urgency towards the end. I took this on board and practised that moment again, exploring how to make the urgency more present and believable.
+
+SECOND CLASS — DIALOGUE WITH EKATERINA
+
+Ekaterina and I continued rehearsing the dialogue we have been developing together.
+
+I noticed a few details I could improve, particularly some parts of the dialogue that I still need to become more familiar with.
+
+One moment I wanted to explore further was when Ekaterina's character says, "Here is my face." I could make more use of the physical action by holding her face, making the movement intentional and creating a stronger sense of intimacy and connection between the characters.
+
+We continued rehearsing and developing the scene.
+
+THEATRE — LEVEL 2 PERFORMANCE
+
+After rehearsals, we watched a performance by the Level 2 students in the college theatre. It was an opportunity to observe other performers and experience their work from the audience's perspective.
+
+PERSONAL REFLECTION
+
+Today's classes reminded me that acting is not only about remembering lines. It is also about understanding intention, using physical movement, responding to another actor and making specific moments feel truthful.
+
+I want to keep working on the smaller details, because sometimes they make the biggest difference to a scene.`,
+    tags: ["SCENE STUDY", "MOVEMENT", "DIALOGUE", "REFLECTION"]
+  }
 };
+
 
 const calendarGrid = document.getElementById('calendar-grid');
 if (calendarGrid) {
