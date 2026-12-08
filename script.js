@@ -1,5 +1,8 @@
 
+// ==========================================
 // MOBILE NAVIGATION
+// ==========================================
+
 const toggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.nav');
 
@@ -20,57 +23,274 @@ if (toggle && nav) {
   });
 }
 
+
+// ==========================================
 // FOOTER YEAR
+// ==========================================
+
 const yearElement = document.getElementById('year');
+
 if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
 }
 
 
+// ==========================================
 // ACTING DIARY
-// Draft dates: every Monday, Tuesday and Wednesday
-// from 7 September to 15 December 2026.
-//
-// These are placeholders only. Edit the entries below
-// with your real classes, rehearsals and reflections.
+// EDIT EACH DATE INDIVIDUALLY BELOW
+// ==========================================
 
-const diaryEntries = {};
+const diaryEntries = {
 
-// Automatically create the 44 draft dates.
-const startDate = new Date(2026, 8, 7);
-const endDate = new Date(2026, 11, 15);
+  // SEPTEMBER 2026
 
-for (
-  let date = new Date(startDate);
-  date <= endDate;
-  date.setDate(date.getDate() + 1)
-) {
-  if ([1, 2, 3].includes(date.getDay())) {
-    const dateKey = [
-      date.getFullYear(),
-      String(date.getMonth() + 1).padStart(2, '0'),
-      String(date.getDate()).padStart(2, '0')
-    ].join('-');
+  "2026-09-07": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 7 September here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
 
-    diaryEntries[dateKey] = {
-      title: "ADD YOUR TITLE",
-      body: "DRAFT — Add what you worked on during this class or rehearsal. Include exercises, scene work, feedback, observations and personal reflections.",
-      tags: ["DRAFT", "ACTING"]
-    };
-  }
-}
+  "2026-09-08": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 8 September here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-09-09": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 9 September here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-09-14": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 14 September here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-09-15": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 15 September here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-09-16": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 16 September here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-09-21": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 21 September here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-09-22": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 22 September here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-09-23": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 23 September here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-09-28": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 28 September here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-09-29": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 29 September here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-09-30": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 30 September here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
 
 
-// YOUR EXISTING REAL ENTRIES
-// Replace the draft for a date by adding its details here.
-// Keep the date format YYYY-MM-DD.
+  // OCTOBER 2026
 
-Object.assign(diaryEntries, {
+  "2026-10-05": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 5 October here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-10-06": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 6 October here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-10-07": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 7 October here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-10-12": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 12 October here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-10-13": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 13 October here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-10-14": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 14 October here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-10-19": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 19 October here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-10-20": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 20 October here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-10-21": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 21 October here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-10-26": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 26 October here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-10-27": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 27 October here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-10-28": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 28 October here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+
+  // NOVEMBER 2026
+
+  "2026-11-02": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 2 November here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-11-03": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 3 November here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-11-04": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 4 November here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-11-09": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 9 November here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-11-10": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 10 November here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-11-11": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 11 November here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-11-16": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 16 November here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-11-17": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 17 November here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-11-18": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 18 November here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
 
   "2026-11-23": {
     title: "New Scenario for Scene",
     body: `Practising in the meeting room in the office.`,
     tags: ["SCENE STUDY", "REHEARSAL"]
+  },
+
+  "2026-11-24": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 24 November here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-11-25": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 25 November here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-11-30": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 30 November here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+
+  // DECEMBER 2026
+
+  "2026-12-01": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 1 December here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-12-02": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 2 December here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-12-07": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 7 December here.`,
+    tags: ["ACTING", "REFLECTION"]
   },
 
   "2026-12-08": {
@@ -101,12 +321,33 @@ Today's classes reminded me that acting is not only about remembering lines. It 
 
 I want to keep working on the smaller details, because sometimes they make the biggest difference to a scene.`,
     tags: ["SCENE STUDY", "MOVEMENT", "DIALOGUE", "REFLECTION"]
+  },
+
+  "2026-12-09": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 9 December here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-12-14": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 14 December here.`,
+    tags: ["ACTING", "REFLECTION"]
+  },
+
+  "2026-12-15": {
+    title: "ADD YOUR TITLE",
+    body: `Write your notes for 15 December here.`,
+    tags: ["ACTING", "REFLECTION"]
   }
 
-});
+};
 
 
+// ==========================================
 // CALENDAR
+// ==========================================
+
 const calendarGrid = document.getElementById('calendar-grid');
 
 if (calendarGrid) {
@@ -125,6 +366,7 @@ if (calendarGrid) {
     prevButton && nextButton
   ) {
     const today = new Date();
+
     let calendarMonth = new Date(
       today.getFullYear(),
       today.getMonth(),
@@ -214,6 +456,7 @@ if (calendarGrid) {
 
     function showEntry(dateKey) {
       const entry = diaryEntries[dateKey];
+
       if (!entry) return;
 
       selectedDate = dateKey;
