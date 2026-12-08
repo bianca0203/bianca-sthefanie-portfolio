@@ -54,7 +54,7 @@ const diaryEntries = {
   },
 
   "2026-09-14": {
-    title: "ADD YOUR TITLE",
+    title: "14_",
     body: `Write your notes for 14 September 2026 here.`,
     tags: ["ACTING", "REFLECTION"]
   },
