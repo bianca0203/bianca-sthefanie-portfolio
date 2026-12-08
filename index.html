@@ -1,75 +1,222 @@
 
-// MOBILE NAVIGATION
-const toggle = document.querySelector('.menu-toggle');
-const nav = document.querySelector('.nav');
+ // ACTING DIARY
+// Each date is written individually so you can edit it directly.
+// Edit the title, body and tags for each day.
+// Keep the date format YYYY-MM-DD.
 
-if (toggle && nav) {
-  toggle.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
-    toggle.textContent = open ? '×' : '☰';
-  });
+const diaryEntries = {
 
-  nav.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      nav.classList.remove('open');
-      toggle.setAttribute('aria-expanded', 'false');
-      toggle.textContent = '☰';
-    });
-  });
-}
+  // SEPTEMBER 2026
 
-// FOOTER YEAR
-const yearElement = document.getElementById('year');
+  "2026-09-07": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-09-08": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-09-09": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-09-14": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-09-15": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-09-16": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-09-21": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-09-22": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-09-23": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-09-28": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-09-29": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-09-30": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
 
-if (yearElement) {
-  yearElement.textContent = new Date().getFullYear();
-}
+  // OCTOBER 2026
 
+  "2026-10-05": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-10-06": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-10-07": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-10-12": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-10-13": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-10-14": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-10-19": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-10-20": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-10-21": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-10-26": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-10-27": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-10-28": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
 
-// ACTING DIARY
-// Draft dates: every Monday, Tuesday and Wednesday
-// from 7 September to 15 December 2026.
-// These are placeholders to edit with your real experiences.
+  // NOVEMBER 2026
 
-const diaryEntries = {};
-
-const startDate = new Date(2026, 8, 7);
-const endDate = new Date(2026, 11, 15);
-
-for (
-  let date = new Date(startDate);
-  date <= endDate;
-  date.setDate(date.getDate() + 1)
-) {
-  if ([1, 2, 3].includes(date.getDay())) {
-    const dateKey = [
-      date.getFullYear(),
-      String(date.getMonth() + 1).padStart(2, '0'),
-      String(date.getDate()).padStart(2, '0')
-    ].join('-');
-
-    diaryEntries[dateKey] = {
-      title: "ADD YOUR TITLE",
-      body: "DRAFT — Add what you worked on during this class or rehearsal. Include exercises, scene work, feedback, observations and personal reflections.",
-      tags: ["DRAFT", "ACTING"]
-    };
-  }
-}
-
-
-// YOUR REAL DIARY ENTRIES
-// These replace the draft entries for the same dates.
-
-Object.assign(diaryEntries, {
-
+  "2026-11-02": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-11-03": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-11-04": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-11-09": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-11-10": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-11-11": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-11-16": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-11-17": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-11-18": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
   "2026-11-23": {
     title: "New Scenario for Scene",
     body: `Practising in the meeting room in the office.`,
     tags: ["SCENE STUDY", "REHEARSAL"]
   },
+  "2026-11-24": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-11-25": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-11-30": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
 
+  // DECEMBER 2026
+
+  "2026-12-01": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-12-02": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-12-07": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
   "2026-12-08": {
     title: "Movement, Urgency and Intimacy",
     body: `FIRST CLASS — STEVE'S DREAM SCENE
@@ -98,176 +245,21 @@ Today's classes reminded me that acting is not only about remembering lines. It 
 
 I want to keep working on the smaller details, because sometimes they make the biggest difference to a scene.`,
     tags: ["SCENE STUDY", "MOVEMENT", "DIALOGUE", "REFLECTION"]
+  },
+  "2026-12-09": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-12-14": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
+  },
+  "2026-12-15": {
+    title: "ADD YOUR TITLE",
+    body: "Add your class notes, exercises, rehearsals and reflections here.",
+    tags: ["ACTING"]
   }
 
-});
-
-
-// CALENDAR
-const calendarGrid = document.getElementById('calendar-grid');
-
-if (calendarGrid) {
-  const monthLabel = document.getElementById('calendar-month');
-  const countLabel = document.getElementById('calendar-count');
-  const entryDate = document.getElementById('entry-date');
-  const entryTitle = document.getElementById('entry-title');
-  const entryBody = document.getElementById('entry-body');
-  const entryTags = document.getElementById('entry-tags');
-  const prevButton = document.getElementById('prev-month');
-  const nextButton = document.getElementById('next-month');
-
-  if (
-    monthLabel && countLabel && entryDate &&
-    entryTitle && entryBody && entryTags &&
-    prevButton && nextButton
-  ) {
-    const today = new Date();
-
-    let calendarMonth = new Date(
-      today.getFullYear(),
-      today.getMonth(),
-      1
-    );
-
-    let selectedDate = null;
-
-    const weekdays = [
-      'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN'
-    ];
-
-    function renderCalendar() {
-      const year = calendarMonth.getFullYear();
-      const month = calendarMonth.getMonth();
-
-      const firstDay =
-        (new Date(year, month, 1).getDay() + 6) % 7;
-
-      const daysInMonth =
-        new Date(year, month + 1, 0).getDate();
-
-      const monthPrefix =
-        `${year}-${String(month + 1).padStart(2, '0')}-`;
-
-      const monthEntries = Object.keys(diaryEntries)
-        .filter(date => date.startsWith(monthPrefix));
-
-      monthLabel.textContent =
-        calendarMonth.toLocaleDateString('en-GB', {
-          month: 'long',
-          year: 'numeric'
-        });
-
-      countLabel.textContent =
-        `${monthEntries.length} ${
-          monthEntries.length === 1 ? 'ENTRY' : 'ENTRIES'
-        }`;
-
-      calendarGrid.innerHTML = '';
-
-      // WEEKDAY LABELS
-      weekdays.forEach(day => {
-        const label = document.createElement('div');
-        label.className = 'calendar-weekday';
-        label.textContent = day;
-        calendarGrid.appendChild(label);
-      });
-
-      // EMPTY CELLS BEFORE THE FIRST DAY
-      for (let i = 0; i < firstDay; i++) {
-        const blank = document.createElement('div');
-        blank.className = 'calendar-day empty';
-        blank.setAttribute('aria-hidden', 'true');
-        calendarGrid.appendChild(blank);
-      }
-
-      // CALENDAR DAYS
-      for (let day = 1; day <= daysInMonth; day++) {
-        const dateKey =
-          `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
-
-        const hasEntry = Boolean(diaryEntries[dateKey]);
-
-        const button = document.createElement('button');
-        button.type = 'button';
-
-        button.className =
-          `calendar-day${hasEntry ? ' has-entry' : ''}${
-            selectedDate === dateKey ? ' selected' : ''
-          }`;
-
-        button.textContent = day;
-        button.disabled = !hasEntry;
-
-        button.setAttribute(
-          'aria-label',
-          hasEntry
-            ? `${day}, ${monthLabel.textContent}: ${diaryEntries[dateKey].title}`
-            : `${day}, ${monthLabel.textContent}`
-        );
-
-        if (hasEntry) {
-          button.addEventListener('click', () => showEntry(dateKey));
-        }
-
-        calendarGrid.appendChild(button);
-      }
-    }
-
-    // SHOW SELECTED DIARY ENTRY
-    function showEntry(dateKey) {
-      const entry = diaryEntries[dateKey];
-
-      if (!entry) return;
-
-      selectedDate = dateKey;
-
-      const date = new Date(`${dateKey}T12:00:00`);
-
-      entryDate.textContent =
-        date.toLocaleDateString('en-GB', {
-          day: 'numeric',
-          month: 'long',
-          year: 'numeric'
-        }).toUpperCase();
-
-      entryTitle.textContent = entry.title;
-      entryBody.textContent = entry.body;
-      entryTags.innerHTML = '';
-
-      (entry.tags || ['ACTING']).forEach(tag => {
-        const chip = document.createElement('span');
-        chip.textContent = tag;
-        entryTags.appendChild(chip);
-      });
-
-      renderCalendar();
-    }
-
-    // PREVIOUS MONTH
-    prevButton.addEventListener('click', () => {
-      calendarMonth = new Date(
-        calendarMonth.getFullYear(),
-        calendarMonth.getMonth() - 1,
-        1
-      );
-
-      selectedDate = null;
-      renderCalendar();
-    });
-
-    // NEXT MONTH
-    nextButton.addEventListener('click', () => {
-      calendarMonth = new Date(
-        calendarMonth.getFullYear(),
-        calendarMonth.getMonth() + 1,
-        1
-      );
-
-      selectedDate = null;
-      renderCalendar();
-    });
-
-    // INITIAL CALENDAR DISPLAY
-    renderCalendar();
-  }
-}
+};
