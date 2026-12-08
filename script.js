@@ -18,13 +18,14 @@ document.getElementById('year').textContent = new Date().getFullYear();
 // Date format: YYYY-MM-DD. Example structure (keep commented until you have a real entry):
 // "2026-12-08": { title: "Working with intention", body: "Your reflection...", tags: ["ACTING", "SCENE STUDY"] }
 
+
 const diaryEntries = {
- "2026-11-23": {
+  "2026-11-23": {
     title: "New Scenario for Scene",
     body: `Practising in the meeting room in the office.`,
     tags: ["SCENE STUDY", "REHEARSAL"]
   },
-  
+
   "2026-12-08": {
     title: "Movement, Urgency and Intimacy",
     body: `FIRST CLASS — STEVE'S DREAM SCENE
@@ -55,6 +56,7 @@ I want to keep working on the smaller details, because sometimes they make the b
     tags: ["SCENE STUDY", "MOVEMENT", "DIALOGUE", "REFLECTION"]
   }
 };
+
 
 
 const calendarGrid = document.getElementById('calendar-grid');
