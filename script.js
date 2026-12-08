@@ -1,8 +1,8 @@
 
-// MOBILE NAVIGATION
 const toggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.nav');
 
+// MOBILE NAVIGATION
 if (toggle && nav) {
   toggle.addEventListener('click', () => {
     const open = nav.classList.toggle('open');
@@ -29,12 +29,12 @@ if (yearElement) {
 
 
 // ACTING DIARY
-// Edit each date directly below.
-// Every date is written separately.
-// Change the title, body and tags for each day.
+// Edit every date individually.
+// Change its title, body and tags.
 // Date format: YYYY-MM-DD.
 
 const diaryEntries = {
+
   "2026-09-07": {
     title: "ADD YOUR TITLE",
     body: `Write your notes for 7 September 2026 here.`,
@@ -322,6 +322,7 @@ I want to keep working on the smaller details, because sometimes they make the b
     body: `Write your notes for 15 December 2026 here.`,
     tags: ["ACTING", "REFLECTION"]
   }
+
 };
 
 
@@ -351,9 +352,9 @@ if (calendarGrid) {
     const daysInMonth = new Date(year, month + 1, 0).getDate();
     const monthPrefix = `${year}-${String(month + 1).padStart(2, '0')}-`;
 
+    // Count every date that has been individually written above.
     const monthEntries = Object.keys(diaryEntries).filter(date =>
-      date.startsWith(monthPrefix) &&
-      diaryEntries[date].title !== 'ADD YOUR TITLE'
+      date.startsWith(monthPrefix)
     );
 
     if (monthLabel) {
@@ -386,11 +387,10 @@ if (calendarGrid) {
     for (let day = 1; day <= daysInMonth; day++) {
       const dateKey = `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
       const hasEntry = Boolean(diaryEntries[dateKey]);
-      const isCompletedEntry = hasEntry && diaryEntries[dateKey].title !== 'ADD YOUR TITLE';
 
       const button = document.createElement('button');
       button.type = 'button';
-      button.className = `calendar-day${isCompletedEntry ? ' has-entry' : ''}${selectedDate === dateKey ? ' selected' : ''}`;
+      button.className = `calendar-day${hasEntry ? ' has-entry' : ''}${selectedDate === dateKey ? ' selected' : ''}`;
       button.textContent = day;
       button.disabled = !hasEntry;
 
