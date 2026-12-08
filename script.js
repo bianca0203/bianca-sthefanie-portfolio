@@ -36,7 +36,7 @@ if (yearElement) {
 const diaryEntries = {
 
   "2026-09-07": {
-    title: "ADD YOUR TITLE",
+    title: "DAY 1",
     body: `Write your notes for 7 September 2026 here.`,
     tags: ["ACTING", "REFLECTION"]
   },
