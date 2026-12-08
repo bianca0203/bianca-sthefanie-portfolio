@@ -19,6 +19,11 @@ document.getElementById('year').textContent = new Date().getFullYear();
 // "2026-12-08": { title: "Working with intention", body: "Your reflection...", tags: ["ACTING", "SCENE STUDY"] }
 
 const diaryEntries = {
+  "2026-11-23": {
+   title: "New scenario for scene",
+    body: `Practicing in the meeting room in the office
+    },
+  
   "2026-12-08": {
     title: "Movement, Urgency and Intimacy",
     body: `FIRST CLASS — STEVE'S DREAM SCENE
