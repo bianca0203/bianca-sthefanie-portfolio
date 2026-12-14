@@ -108,8 +108,14 @@ const diaryEntries = {
   },
 
   "2026-10-05": {
-    title: "ADD YOUR TITLE",
-    body: `Write your notes for 5 October 2026 here.`,
+    title: "Stepping onto the stage",
+    body: `We were asked to walk from behind the curtains onto the stage and introduce ourselves by saying, “Hi, my name is Bianca.”
+
+It felt a little strange and unnatural at first. As I walked back behind the curtains, I remember quietly laughing to myself because the whole experience felt slightly awkward. I wasn't particularly nervous, but I was aware of feeling a little self-conscious.
+
+At the same time, I enjoyed being there. It reminded me that not every experience has to feel comfortable or natural straight away. Sometimes, the important thing is simply to show up, step forward and allow yourself to experience the discomfort.
+
+A small exercise, but a good reminder that confidence also comes from doing things that initially feel unfamiliar.`,
     tags: ["ACTING", "REFLECTION"]
   },
 
